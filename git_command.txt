@@ -1,0 +1,35 @@
+1 try { . "c:\Users\Sumit Dwivedi\AppData\Local\Programs\Microsoft VS Code\4fe60c8b1c\reso...
+   2 python testing.py                                                                          
+   3 ls -l                                                                                      
+   4 ls -l                                                                                      
+   5 ls                                                                                         
+   6 ls -l                                                                                      
+   7 rm testing.py                                                                              
+   8 ls                                                                                         
+   9 git init                                                                                   
+  10 ls                                                                                         
+  11 ls -a                                                                                      
+  12 ls                                                                                         
+  13 git init                                                                                   
+  14 git status                                                                                 
+  15 ld                                                                                         
+  16 ls                                                                                         
+  17 dir                                                                                        
+  18 git status                                                                                 
+  19 git add testing.py                                                                         
+  20 git status                                                                                 
+  21 git rm --cached testing.py                                                                 
+  22 git status                                                                                 
+  23 git add testing.py                                                                         
+  24 git status                                                                                 
+  25 git add .                                                                                  
+  26 git status                                                                                 
+  27 git commit -m "added testing files"                                                        
+  28 git status                                                                                 
+  29 rm testing.py                                                                              
+  30 ls                                                                                         
+  31 git status                                                                                 
+  32 git restore testing.py                                                                     
+  33 git status                                                                                 
+  34 ls                                                                                         
+  35 git status
